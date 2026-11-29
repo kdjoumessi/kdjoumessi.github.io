@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Kerol DJOUMESSI"
-excerpt: "Data Scientist based in Tübingen (Germany). Looking for new career opportunities and collaborations."
+excerpt: "Data Scientist based in Tübingen (Germany). Looking for collaborations."
 author_profile: true
 header:
   overlay_image: /assets/images/tuebingen.jpeg
   overlay_filter: 0.5 # same as adding an opacity of 0.5 to a black background
 ---
 # About me
-I am currently a postdoc researcher at the [Hertie Institute for AI in Brain Health](https://hertie.ai/data-science/about-us), where my work focuses on trustworthy AI for medical applications. My research interests center on building methods that can safely and reliably improve patient care and support user well-being.
+I am an independent junior research group leader at the University of Tübingen and a Junior German Research Chair in Machine Learning for Science at AIMS-RIC in Kigali. My work focuses on trustworthy AI for medical applications, and my research interests center on building methods that can safely and reliably improve patient care and support user well-being.
 
 I completed my PhD on __Interpretable Machine Learning for Safe Medical Diagnostics__ in the Department of Data Science at the [Hertie Institute for Artificial Intelligence in Brain Health](https://hertie.ai/data-science/team/members/kerol-djoumessi) at the [University of Tübingen](https://uni-tuebingen.de/en/). During my PhD studies, I was also a scholar of the [International Max Planck Research School for Intelligent Systems (IMPRS-IS)](https://imprs.is.mpg.de/scholars).
  
