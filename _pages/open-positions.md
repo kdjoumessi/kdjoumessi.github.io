@@ -8,7 +8,7 @@ My research group develops **trustworthy AI for medical image analysis**, combin
 
 I welcome opportunities for joint supervision between the **University of Tübingen** and the **African Institute for Mathematical Sciences (AIMS)**, including its centers in South Africa, Senegal, Rwanda, and Cameroon.
 
-If you are interested in working with me, please get in touch by email using the subject line **"Trustworthy AI Lab"**. In your message, briefly introduce yourself and describe your research interests. Please also attach your CV and a motivation letter.
+If you are interested in working with me, please get in touch by email (_kerol@aims.ac.za_) using the subject line **"Trustworthy AI Lab"**. In your message, briefly introduce yourself and describe your research interests. Please also attach your CV and a motivation letter.
 
 ## Postdoctoral Researchers and PhD Students
 I currently consider postdoctoral researchers and PhD students **exclusively through the AIMS network**. These positions are based in Kigali, Rwanda, and successful candidates must either already be based in Kigali or be willing to relocate there.
