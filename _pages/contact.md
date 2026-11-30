@@ -4,6 +4,10 @@ title: "Contact"
 permalink: /contact/
 author_profile: false
 ---
-PhD student at the <a href="https://hertie.ai/" target="_blank">Hertie Institute for Artificial Intelligence in Brain Health</a>, <a href="https://uni-tuebingen.de/en/" target="_blank"> Tübingen University </a>, and at <a href="https://imprs.is.mpg.de/"> The International Max Planck Research School for Intelligent Systems (IMPRS-IS) </a> <br>
+<ul>
+  <li> Early career group leader, <a href="https://uni-tuebingen.de/"> University of Tübingen </a>, Germany </li>
+  <li> Associated Faculty, <a href="https://imprs.is.mpg.de/"> The International Max Planck Research School for Intelligent Systems (IMPRS-IS) </a> </li>
+  <li> Junior German Research Chair in Machine Learning for Science, <a href="https://aimsric.org/"> AIMS Research and Innovation Centre (AIMS RIC) </a>, Kigali, Rwanda </li>
+</ul>
 
-Email: _kerol@aims.ac.za_
+Preferred email: _kerol@aims.ac.za_
