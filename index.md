@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Kerol DJOUMESSI"
-excerpt: "Independent Research Group Leader, Junior German Research Chair. Open for collaborations."
+excerpt: "Independent Research Group Leader and Junior German Research Chair in Machine Learning for Science. Open for collaborations."
 author_profile: true
 header:
   overlay_image: /assets/images/tuebingen.jpeg
